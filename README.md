@@ -2,6 +2,8 @@
 
 (difficulty: 🔥)
 
+Hello!
+
 `text-utils` is a small TypeScript library with tests, a type check and a build. Your job is to write the pipeline for it.
 
 ## Put the project on GitHub
