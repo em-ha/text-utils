@@ -1,8 +1,8 @@
 # Write a Workflow
+[![CI](https://github.com/em-ha/text-utils/actions/workflows/ci.yml/badge.svg)](https://github.com/em-ha/text-utils/actions/workflows/ci.yml)
 
 (difficulty: 🔥)
 
-Hello!
 
 `text-utils` is a small TypeScript library with tests, a type check and a build. Your job is to write the pipeline for it.
 
